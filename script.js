@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Servicio Técnico A.M.G — script.js
+   Servicio Técnico M.G — script.js
    Motor: un único bucle rAF que escribe --p en cada [data-pin] (scroll slow-motion).
    Todo es a prueba de fallos: el contenido es visible por defecto y cada revelado
    tiene respaldo por geometría. anime.js es opcional (solo entradas).
@@ -9,7 +9,7 @@
 
   /* ---------- Constante única de WhatsApp ---------- */
   const WHATSAPP_NUMBER = "525666978427";
-  const DEFAULT_MSG = "Hola, vi la página de A.M.G. Servicio Técnico y quiero información para reparar mi electrodoméstico.";
+  const DEFAULT_MSG = "Hola, vi la página de Servicio Técnico M.G y quiero información para reparar mi electrodoméstico.";
 
   /* ---------- Utilidades ---------- */
   const $ = (s, c = document) => c.querySelector(s);
@@ -535,7 +535,7 @@
     back.addEventListener('click', () => show(Math.max(1, step - 1)));
     f.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (!WHATSAPP_NUMBER) { err.textContent = 'El envío por WhatsApp no está disponible por ahora. Llámanos al 56 6697 8427.'; return; }
+      if (!WHATSAPP_NUMBER) { err.textContent = 'El envío por WhatsApp no está disponible por ahora. Llámanos al 56 2034 4383.'; return; }
       if (step !== 3) { if (validate(step)) show(step + 1); return; }
       if (!validate(3)) return;
       const com = f.comentario.value.trim();
